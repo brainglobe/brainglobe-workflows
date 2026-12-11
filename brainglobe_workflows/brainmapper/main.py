@@ -64,6 +64,8 @@ def main():
             additional_images_downsample=additional_images_downsample,
             backend=args.backend,
             debug=args.debug,
+            save_original_orientation=args.save_original_orientation,
+            brain_geometry=args.brain_geometry,
         )
 
     else:
