@@ -17,7 +17,12 @@ from brainglobe_utils.general.numerical import (
     check_positive_int,
 )
 from brainglobe_utils.general.string import check_str
-from brainreg.core.cli import atlas_parse, geometry_parser, niftyreg_parse
+from brainreg.core.cli import (
+    atlas_parse,
+    geometry_parser,
+    niftyreg_parse,
+    registration_options_parse,
+)
 from brainreg.core.cli import backend_parse as brainreg_backend_parse
 from cellfinder.core.download.cli import download_parser
 from cellfinder.core.tools.source_files import user_specific_configuration_path
@@ -69,6 +74,7 @@ def brainmapper_parser():
     # brainreg options
     parser = atlas_parse(parser)
     parser = geometry_parser(parser)
+    parser = registration_options_parse(parser)
     parser = brainreg_backend_parse(parser)
     # This needs to be abstracted away into brainreg for multiple backends
     parser = niftyreg_parse(parser)
