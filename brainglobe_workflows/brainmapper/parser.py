@@ -410,26 +410,29 @@ def classification_parse(parser):
         "--norm-channels",
         dest="normalize_channels",
         action="store_true",
-        help="For classification only - whether to normalize the cubes to the "
-        "mean/std of the image channels before classification. If the model "
-        "used for classification was trained on normalized data, this should "
-        "be enabled.",
+        help="For classification only - whether to normalize the signal and"
+        "background channels to a mean of zero and standard deviation of 1"
+        "before classification. If the model used for classification was "
+        "trained on normalized data, this should be enabled.",
     )
     classification_parser.add_argument(
-        "--norm-sampling",
-        dest="normalization_down_sampling",
+        "--norm-n-sampling-planes",
+        dest="normalization_n_sampling_planes",
         type=check_positive_int,
-        default=32,
-        help="If normalizing the cubes is enabled, the input channels will be "
-        "down-sampled in z by this value before calculating their mean/std. "
-        "E.g. a value of 2 means every second z plane will be used.",
+        default=50,
+        help="If channel normalizing is enabled, the input channels "
+        "will be down-sampled in the first axis to use approximately this many"
+        " planes -- equally spaced, before calculating their mean/std. E.g. a "
+        "value of 50 for a dataset of 200 planes means every fourth plane will"
+        " be used.",
     )
     classification_parser.add_argument(
         "--classification-max-workers",
         dest="classification_max_workers",
         type=check_positive_int,
-        default=6,
-        help="The max number of sub-processes to use for data loading / processing during classification.",
+        default=3,
+        help="The max number of sub-processes to use for data loading / "
+        "processing during classification.",
     )
     return parser
 

@@ -187,7 +187,7 @@ def run_all(args, what_to_run, atlas):
                 network_depth=args.network_depth,
                 pin_memory=args.pin_memory,
                 normalize_channels=args.normalize_channels,
-                normalization_down_sampling=args.normalization_down_sampling,
+                normalization_n_sampling_planes=args.normalization_n_sampling_planes,
                 max_workers=args.classification_max_workers,
             )
             save_cells(

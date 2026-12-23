@@ -77,9 +77,9 @@ class CellfinderConfig:
     torch_device: Optional[str]
     pin_memory: bool
     normalize_channels: bool = False
-    normalization_down_sampling: int = 32
+    normalization_n_sampling_planes: int = 50
     detect_centre_of_intensity: bool = False
-    classification_max_workers: int = 6
+    classification_max_workers: int = 3
 
     # Optional parameters
 
@@ -407,7 +407,7 @@ def run_workflow_from_cellfinder_run(cfg: CellfinderConfig):
         torch_device=cfg.torch_device,
         pin_memory=cfg.pin_memory,
         normalize_channels=cfg.normalize_channels,
-        normalization_down_sampling=cfg.normalization_down_sampling,
+        normalization_n_sampling_planes=cfg.normalization_n_sampling_planes,
         detect_centre_of_intensity=cfg.detect_centre_of_intensity,
         classification_max_workers=cfg.classification_max_workers,
     )

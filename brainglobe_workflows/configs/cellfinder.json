@@ -36,7 +36,7 @@
   "torch_device": null,
   "pin_memory": false,
   "normalize_channels": false,
-  "normalization_down_sampling": 32,
+  "normalization_n_sampling_planes": 50,
   "detect_centre_of_intensity": false,
-  "classification_max_workers": 6
+  "classification_max_workers": 3
 }
