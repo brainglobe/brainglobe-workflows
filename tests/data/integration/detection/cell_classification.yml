@@ -1,0 +1,284 @@
+brainglobe_utils_version: 0.11.4
+CellCounter_Marker_File: true
+num_candidates: 56
+candidate_cells:
+  - x: 132
+    y: 308
+    z: 10
+    type: 2
+    metadata: {}
+  - x: 216
+    y: 492
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 223
+    y: 133
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 195
+    y: 209
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 240
+    y: 253
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 159
+    y: 318
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 208
+    y: 338
+    z: 14
+    type: 2
+    metadata: {}
+  - x: 317
+    y: 125
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 119
+    y: 165
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 205
+    y: 244
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 125
+    y: 264
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 274
+    y: 310
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 122
+    y: 338
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 630
+    y: 359
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 163
+    y: 403
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 185
+    y: 296
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 171
+    y: 297
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 103
+    y: 303
+    z: 12
+    type: 2
+    metadata: {}
+  - x: 187
+    y: 153
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 207
+    y: 443
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 156
+    y: 400
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 128
+    y: 421
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 142
+    y: 159
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 196
+    y: 462
+    z: 13
+    type: 2
+    metadata: {}
+  - x: 319
+    y: 211
+    z: 11
+    type: 2
+    metadata: {}
+  - x: 49
+    y: 482
+    z: 11
+    type: 2
+    metadata: {}
+  - x: 304
+    y: 110
+    z: 11
+    type: 2
+    metadata: {}
+  - x: 141
+    y: 159
+    z: 11
+    type: 2
+    metadata: {}
+  - x: 236
+    y: 212
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 223
+    y: 269
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 165
+    y: 293
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 138
+    y: 296
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 188
+    y: 333
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 214
+    y: 352
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 236
+    y: 358
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 214
+    y: 462
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 234
+    y: 233
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 189
+    y: 252
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 145
+    y: 272
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 57
+    y: 296
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 142
+    y: 421
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 98
+    y: 343
+    z: 15
+    type: 2
+    metadata: {}
+  - x: 213
+    y: 277
+    z: 17
+    type: 2
+    metadata: {}
+  - x: 597
+    y: 254
+    z: 17
+    type: 2
+    metadata: {}
+  - x: 415
+    y: 143
+    z: 17
+    type: 2
+    metadata: {}
+  - x: 198
+    y: 331
+    z: 17
+    type: 2
+    metadata: {}
+  - x: 129
+    y: 422
+    z: 17
+    type: 2
+    metadata: {}
+  - x: 165
+    y: 305
+    z: 19
+    type: 2
+    metadata: {}
+  - x: 183
+    y: 424
+    z: 16
+    type: 2
+    metadata: {}
+  - x: 203
+    y: 381
+    z: 16
+    type: 2
+    metadata: {}
+  - x: 278
+    y: 237
+    z: 16
+    type: 2
+    metadata: {}
+  - x: 187
+    y: 295
+    z: 16
+    type: 2
+    metadata: {}
+  - x: 158
+    y: 400
+    z: 16
+    type: 2
+    metadata: {}
+  - x: 99
+    y: 342
+    z: 18
+    type: 2
+    metadata: {}
+  - x: 198
+    y: 429
+    z: 18
+    type: 2
+    metadata: {}
+  - x: 240
+    y: 468
+    z: 18
+    type: 2
+    metadata: {}

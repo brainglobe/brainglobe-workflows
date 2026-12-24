@@ -61,7 +61,7 @@ class Paths:
     deleted if "--debug" is not used.
     """
 
-    def __init__(self, output_dir):
+    def __init__(self, output_dir, yml_points_file: bool = False):
         self.output_dir = output_dir
         self.registration_output_folder = os.path.join(
             self.output_dir, "registration"
@@ -70,12 +70,15 @@ class Paths:
         self.registration_metadata_path = os.path.join(
             self.registration_output_folder, "brainreg.json"
         )
+        self.points_suffix = ".yml" if yml_points_file else ".xml"
 
     def make_channel_specific_paths(self):
         self.points_directory = os.path.join(self.output_dir, "points")
-        self.detected_points = os.path.join(self.points_directory, "cells.xml")
+        self.detected_points = os.path.join(
+            self.points_directory, f"cells{self.points_suffix}"
+        )
         self.classified_points = os.path.join(
-            self.points_directory, "cell_classification.xml"
+            self.points_directory, f"cell_classification{self.points_suffix}"
         )
         self.downsampled_points = os.path.join(
             self.points_directory, "downsampled.points"
@@ -118,7 +121,7 @@ def prep_brainmapper_general():
     if not os.path.exists(args.output_dir):
         os.makedirs(args.output_dir)
 
-    args.paths = Paths(args.output_dir)
+    args.paths = Paths(args.output_dir, yml_points_file=args.yml_points_file)
 
     fancylog.start_logging(
         args.output_dir,
@@ -266,9 +269,10 @@ class CalcWhatToRun:
             self.register = False
 
     def channel_specific_update(self, args):
+        suffix = args.paths.points_suffix
         if os.path.exists(args.paths.detected_points):
             logging.warning(
-                "Initial detection file exists (cells.xml), "
+                f"Initial detection file exists (cells{suffix}), "
                 "assuming already run. Skipping."
             )
             self.detect = False
@@ -276,7 +280,7 @@ class CalcWhatToRun:
         if os.path.exists(args.paths.classified_points):
             logging.warning(
                 "Cell classification file "
-                "(cell_classification.xml)"
+                f"(cell_classification{suffix})"
                 " exists, assuming already run. Skipping cell detection, "
                 "and classification"
             )
