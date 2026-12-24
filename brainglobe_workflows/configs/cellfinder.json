@@ -1,6 +1,7 @@
 {
   "data_url": "https://gin.swc.ucl.ac.uk/brainglobe/test-data/raw/main/cellfinder/cellfinder-test-data.zip",
   "data_hash": "b0ef53b1530e4fa3128fcc0a752d0751909eab129d701f384fc0ea5f138c5914",
+  "yml_points_file": false,
   "voxel_sizes": [
     5,
     2,

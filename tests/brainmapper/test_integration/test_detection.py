@@ -15,7 +15,7 @@ data_dir = Path(__file__).parents[3] / Path(
 )
 signal_data = os.path.join(data_dir, "crop_planes", "ch0")
 background_data = os.path.join(data_dir, "crop_planes", "ch1")
-cells_validation_xml = os.path.join(data_dir, "cell_classification.xml")
+cells_validation_xml = os.path.join(data_dir, "cell_classification.yml")
 
 x_pix = "2"
 y_pix = "2"
@@ -28,7 +28,8 @@ DETECTION_TOLERANCE = 2
 
 
 @pytest.mark.slow
-def test_detection_full(tmpdir):
+@pytest.mark.parametrize("yml_points_file", [False, True])
+def test_detection_full(tmpdir, yml_points_file):
     cellfinder_args = [
         "cellfinder",
         "-s",
@@ -48,10 +49,13 @@ def test_detection_full(tmpdir):
         "--no-register",
         "--save-planes",
     ]
+    if yml_points_file:
+        cellfinder_args.append("--yml-points-file")
     sys.argv = cellfinder_args
     cellfinder_run()
 
-    cells_test_xml = tmpdir / "points" / "cell_classification.xml"
+    suffix = ".yml" if yml_points_file else ".xml"
+    cells_test_xml = tmpdir / "points" / f"cell_classification{suffix}"
 
     cells_validation = cell_io.get_cells(cells_validation_xml)
     cells_test = cell_io.get_cells(str(cells_test_xml))

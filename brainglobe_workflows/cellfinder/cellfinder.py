@@ -51,6 +51,7 @@ class CellfinderConfig:
 
     # Required parameters
     voxel_sizes: tuple[float, float, float]
+    yml_points_file: bool
     start_plane: int
     end_plane: int
     trained_model: Optional[os.PathLike]
@@ -98,7 +99,8 @@ class CellfinderConfig:
     # it is assumed to be under _install_path
     # (see __post_init__ method)
     output_dir_basename: str = "cellfinder_output_"
-    detected_cells_filename: str = "detected_cells.xml"
+    detected_cells_filename_prefix: str = "detected_cells"
+    detected_cells_filename: str = ""
     output_parent_dir: Optional[Pathlike] = None
 
     # source of data to download
@@ -130,6 +132,11 @@ class CellfinderConfig:
         self : CellfinderConfig
             a CellfinderConfig instance
         """
+        if not self.detected_cells_filename:
+            suffix = ".yml" if self.yml_points_file else ".xml"
+            self.detected_cells_filename = (
+                self.detected_cells_filename_prefix + suffix
+            )
 
         # Add input data paths to config
         self.add_input_paths()

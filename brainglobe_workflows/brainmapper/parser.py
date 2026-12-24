@@ -194,6 +194,13 @@ def run_parse(parser):
         action="store_true",
         help="Do not create figures (e.g. heatmap)",
     )
+    run_parser.add_argument(
+        "--yml-points-file",
+        dest="yml_points_file",
+        action="store_true",
+        help="If provided, points files will be saved as yaml files instead "
+        "of the default xml.",
+    )
 
     return parser
 
